@@ -20,4 +20,24 @@ Protótipo em evolução, testado em treino real em 10/12/2026.
 
 ## Como rodar
 
-O código completo do app será publicado aqui em seguida.
+Requer Node.js 18+.
+
+```bash
+npm install
+npm run dev
+```
+
+Abra o endereço mostrado no terminal (geralmente http://localhost:5173).
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+npm run preview
+```
+
+Os dados ficam salvos no navegador (localStorage), com seed inicial do programa Upper/Lower e das sessões de 07/12, 09/12 e 10/12/2026.
+
+## Nota
+
+O código aqui é uma reconstrução limpa e rodável (Vite + React + TypeScript) baseada no protótipo e nos dados reais dele — o código-fonte do protótipo original não é exportável diretamente.
