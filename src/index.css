@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; }
+.app[data-theme='claro'] { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b; --border: #e2e8f0; --accent: #22c55e; --accent-text: #052e16; --warning-bg: #fef3c7; --warning-text: #92400e; }
+.app[data-theme='escuro'] { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --border: #334155; --accent: #22c55e; --accent-text: #052e16; --warning-bg: #451a03; --warning-text: #fde68a; }
+.app { background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 72px; }
+.topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 16px; flex-wrap: wrap; }
+.topbar h1 { margin: 0; font-size: 1.4rem; }
+.muted { color: var(--muted); }
+main { padding: 0 16px 16px; max-width: 720px; margin: 0 auto; }
+h2 { font-size: 1.15rem; margin: 20px 0 8px; }
+h3 { margin: 0 0 4px; font-size: 1rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin: 12px 0; }
+.today { border: 2px solid var(--accent); }
+.btn-primary { background: var(--accent); color: var(--accent-text); border: 0; border-radius: 10px; padding: 12px 16px; font-weight: 700; font-size: 1rem; cursor: pointer; min-height: 44px; }
+.btn-primary:disabled { opacity: 0.5; }
+.btn-primary.big { width: 100%; margin-top: 12px; }
+.link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 8px 0; font-size: 0.95rem; }
+.chip { border: 1px solid var(--border); background: var(--card); color: var(--text); border-radius: 999px; padding: 8px 12px; cursor: pointer; min-height: 36px; }
+.chip.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 700; }
+.theme-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.stats { display: flex; gap: 12px; }
+.stat { flex: 1; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; text-align: center; display: flex; flex-direction: column; }
+.stat strong { font-size: 1.3rem; }
+.stat span { color: var(--muted); font-size: 0.85rem; }
+.program-head { width: 100%; display: flex; justify-content: space-between; background: none; border: 0; color: var(--text); cursor: pointer; padding: 4px 0; font-size: 1rem; }
+.routine-row { border-top: 1px solid var(--border); padding: 12px 0; }
+.routine-name { background: none; border: 0; color: var(--text); cursor: pointer; text-align: left; padding: 8px 0; font-size: 0.95rem; display: block; width: 100%; }
+.plan-list { margin: 8px 0; padding-left: 18px; line-height: 1.6; }
+.set-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--border); padding: 10px 0; }
+.set-row.done { opacity: 0.65; }
+.set-num { font-weight: 700; min-width: 64px; }
+input, select { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 1rem; min-height: 44px; }
+input[type='number'] { width: 90px; }
+.search { width: 100%; margin-bottom: 8px; }
+.rest-banner { background: var(--accent); color: var(--accent-text); border-radius: 10px; padding: 12px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 8px; }
+.warning { background: var(--warning-bg); color: var(--warning-text); border-radius: 10px; padding: 12px; margin: 12px 0; }
+.strava { white-space: pre-wrap; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 0.9rem; }
+.catalog { list-style: none; padding: 0; }
+.evolution-row { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--border); flex-wrap: wrap; }
+.bottomnav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: var(--card); border-top: 1px solid var(--border); }
+.bottomnav button { flex: 1; background: none; border: 0; color: var(--muted); padding: 14px 4px; cursor: pointer; font-size: 0.9rem; min-height: 56px; }
+.bottomnav button.active { color: var(--accent); font-weight: 700; }
+.workout { padding-bottom: 24px; }
